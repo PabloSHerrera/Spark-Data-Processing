@@ -31,6 +31,12 @@ Python · Apache Spark · PySpark · Databricks · Jupyter Notebook
 2. Import `Lab 8.ipynb` into a Databricks workspace (or run it locally with PySpark installed).
 3. Upload the dataset and run all cells.
 
+## Authors
+
+Pablo Herrera, Michelle Mejía, Silvia Illescas and Emilio Reyes.
+
+Pablo prepared the data loading and the first exercises (1 to 7), and reviewed the final version. Michelle, Silvia and Emilio completed the remaining exercises.
+
 ---
 
 *Developed as part of the Data Science course at Universidad del Valle de Guatemala.*
